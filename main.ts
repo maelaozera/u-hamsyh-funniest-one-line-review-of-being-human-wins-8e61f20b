@@ -1,4 +1,5 @@
 // Funniest One-Line Review of Being Human Wins
+// Repair check: this comment-only edit must keep the output byte-identical.
 // A deterministic Node program that writes a single product-review
 // sentence about being human, closed by a star rating, to
 // /output/entry.txt with no trailing newline.
